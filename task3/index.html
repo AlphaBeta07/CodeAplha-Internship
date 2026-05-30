@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anish Landage | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+    <div id="particles-js"></div>
+
+    <nav class="navbar glass-nav">
+        <div class="nav-content">
+            <a href="#" class="logo">AL.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle"><i class="fas fa-sun"></i></button>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content reveal">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Anish Landage</h1>
+                <h2 class="role">I am a <span class="typing-text"></span></h2>
+                <p class="summary">Passionate about building intuitive web experiences and AI-driven solutions.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="resume.pdf" target="_blank" class="btn btn-outline">Download Resume <i class="fas fa-download"></i></a>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="section-title reveal">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content reveal">
+                <div class="about-text glass-card">
+                    <h3>Career Objective</h3>
+                    <p>To leverage my skills in Frontend Development, AI integrations, and problem-solving to build impactful digital solutions while continuously learning and growing in the dynamic field of technology.</p>
+                    <br>
+                    <h3>Professional Summary</h3>
+                    <p>I am a dedicated Web Developer and Student Ambassador with a strong foundation in modern web technologies and a keen interest in Artificial Intelligence. I enjoy transforming complex problems into elegant, user-friendly interfaces.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="section-title reveal">
+                <h2>My Skills</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-container reveal">
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+                    <div class="skill-bars">
+                        <div class="skill"><div class="skill-info"><span>HTML</span></div><div class="progress-line"><span style="width: 95%;"></span></div></div>
+                        <div class="skill"><div class="skill-info"><span>CSS</span></div><div class="progress-line"><span style="width: 90%;"></span></div></div>
+                        <div class="skill"><div class="skill-info"><span>JavaScript</span></div><div class="progress-line"><span style="width: 85%;"></span></div></div>
+                        <div class="skill"><div class="skill-info"><span>React</span></div><div class="progress-line"><span style="width: 80%;"></span></div></div>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-server"></i> Backend & DB</h3>
+                    <div class="skill-bars">
+                        <div class="skill"><div class="skill-info"><span>Python</span></div><div class="progress-line"><span style="width: 85%;"></span></div></div>
+                        <div class="skill"><div class="skill-info"><span>Flask</span></div><div class="progress-line"><span style="width: 75%;"></span></div></div>
+                        <div class="skill"><div class="skill-info"><span>Firebase</span></div><div class="progress-line"><span style="width: 80%;"></span></div></div>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h3><i class="fas fa-tools"></i> Tools</h3>
+                    <div class="skill-bars">
+                        <div class="skill"><div class="skill-info"><span>Git</span></div><div class="progress-line"><span style="width: 90%;"></span></div></div>
+                        <div class="skill"><div class="skill-info"><span>GitHub</span></div><div class="progress-line"><span style="width: 90%;"></span></div></div>
+                        <div class="skill"><div class="skill-info"><span>VS Code</span></div><div class="progress-line"><span style="width: 95%;"></span></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <div class="section-title reveal">
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="project-filter reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card glass-card reveal" data-category="ai">
+                    <div class="project-img"><img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=600&q=80" alt="ThreadCounty"></div>
+                    <div class="project-info">
+                        <h3>ThreadCounty</h3>
+                        <p>AI-based Fabric Thread Counting System</p>
+                        <div class="tech-stack"><span>Python</span><span>OpenCV</span><span>React</span></div>
+                        <div class="project-links"><a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a><a href="#" class="btn-small"><i class="fas fa-external-link-alt"></i> Live</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-category="web">
+                    <div class="project-img"><img src="https://images.unsplash.com/photo-1574634534894-89d7576c8259?auto=format&fit=crop&w=600&q=80" alt="Countify"></div>
+                    <div class="project-info">
+                        <h3>Countify</h3>
+                        <p>Fabric Analysis Platform</p>
+                        <div class="tech-stack"><span>HTML/CSS</span><span>JS</span><span>Firebase</span></div>
+                        <div class="project-links"><a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a><a href="#" class="btn-small"><i class="fas fa-external-link-alt"></i> Live</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-category="web">
+                    <div class="project-img"><img src="https://images.unsplash.com/photo-1471506480208-91b3a4cc78be?auto=format&fit=crop&w=600&q=80" alt="Rail Dash"></div>
+                    <div class="project-info">
+                        <h3>Rail Dash</h3>
+                        <p>QR-based Rail Fitting Identification System</p>
+                        <div class="tech-stack"><span>React</span><span>Node.js</span><span>QR Scanner</span></div>
+                        <div class="project-links"><a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a><a href="#" class="btn-small"><i class="fas fa-external-link-alt"></i> Live</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-category="ai">
+                    <div class="project-img"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80" alt="NotebookLM Clone"></div>
+                    <div class="project-info">
+                        <h3>NotebookLM Clone</h3>
+                        <p>AI-powered Learning Assistant</p>
+                        <div class="tech-stack"><span>React</span><span>LLM APIs</span><span>Flask</span></div>
+                        <div class="project-links"><a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a><a href="#" class="btn-small"><i class="fas fa-external-link-alt"></i> Live</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-category="web">
+                    <div class="project-img"><img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=600&q=80" alt="Smart Parking Finder"></div>
+                    <div class="project-info">
+                        <h3>Smart Parking Finder</h3>
+                        <p>Smart Parking Management System</p>
+                        <div class="tech-stack"><span>JavaScript</span><span>Maps API</span><span>Firebase</span></div>
+                        <div class="project-links"><a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a><a href="#" class="btn-small"><i class="fas fa-external-link-alt"></i> Live</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="section-title reveal">
+                <h2>Get In Touch</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-container reveal">
+                <div class="contact-info glass-card">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div><h4>Email</h4><p>hello@anishlandage.com</p></div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div><h4>LinkedIn</h4><p>linkedin.com/in/anishlandage</p></div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-github"></i>
+                        <div><h4>GitHub</h4><p>github.com/anishlandage</p></div>
+                    </div>
+                </div>
+                <form class="contact-form glass-card">
+                    <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+                    <div class="form-group"><input type="email" placeholder="Your Email" required></div>
+                    <div class="form-group"><textarea placeholder="Your Message" rows="5" required></textarea></div>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Anish Landage. All rights reserved.</p>
+        <div class="visitor-counter">Visitors: <span id="counter">1,204</span></div>
+    </footer>
+
+    <a href="#home" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Calculator Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- History Panel -->
+    <div class="history-panel" id="historyPanel">
+        <div class="history-header">
+            <h2>History</h2>
+            <button id="clearHistory">
+                <i class="fa-solid fa-trash"></i>
+            </button>
+        </div>
+
+        <ul id="historyList"></ul>
+    </div>
+
+    <!-- Calculator -->
+    <div class="calculator">
+
+        <div class="top-bar">
+            <button id="themeToggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button id="toggleHistory">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+            </button>
+        </div>
+
+        <div class="display">
+
+            <div class="previous" id="previousOperand"></div>
+
+            <div class="current" id="currentOperand">
+                0
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <!-- Row 1 -->
+            <button class="btn danger" data-action="clear">AC</button>
+            <button class="btn danger" data-action="delete">DEL</button>
+            <button class="btn operator" data-action="percent">%</button>
+            <button class="btn operator" data-action="divide">÷</button>
+
+            <!-- Row 2 -->
+            <button class="btn scientific" data-action="sqrt">√</button>
+            <button class="btn number" data-number="7">7</button>
+            <button class="btn number" data-number="8">8</button>
+            <button class="btn number" data-number="9">9</button>
+
+            <!-- Row 3 -->
+            <button class="btn scientific" data-action="power">x²</button>
+            <button class="btn number" data-number="4">4</button>
+            <button class="btn number" data-number="5">5</button>
+            <button class="btn number" data-number="6">6</button>
+
+            <!-- Row 4 -->
+            <button class="btn operator" data-action="multiply">×</button>
+            <button class="btn number" data-number="1">1</button>
+            <button class="btn number" data-number="2">2</button>
+            <button class="btn number" data-number="3">3</button>
+
+            <!-- Row 5 -->
+            <button class="btn operator" data-action="subtract">−</button>
+            <button class="btn scientific" data-action="pi">π</button>
+            <button class="btn scientific" data-action="e">e</button>
+            <button class="btn operator" data-action="add">+</button>
+
+            <!-- Row 6 -->
+            <button class="btn zero number" data-number="0">0</button>
+            <button class="btn number" data-action="decimal">.</button>
+            <button class="btn equal" data-action="calculate">=</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

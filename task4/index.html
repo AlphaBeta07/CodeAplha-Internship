@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Playlist -->
+        <aside class="sidebar glass-panel">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-music"></i> My Playlist</h2>
+                <button id="themeToggle"><i class="fas fa-moon"></i></button>
+            </div>
+            
+            <div class="upload-section">
+                <label for="audioUpload" class="upload-btn">
+                    <i class="fas fa-cloud-upload-alt"></i> Add Local Songs
+                </label>
+                <input type="file" id="audioUpload" accept="audio/*" multiple hidden>
+            </div>
+            
+            <ul id="playlist" class="playlist-list">
+                <!-- Songs will be injected here -->
+            </ul>
+        </aside>
+
+        <!-- Main Player -->
+        <main class="player-main glass-panel">
+            <div class="now-playing-container">
+                <div class="album-art" id="albumArt">
+                    <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=400&q=80" alt="Album Art" id="coverImg">
+                    <div class="music-waves" id="musicWaves">
+                        <span></span><span></span><span></span><span></span>
+                    </div>
+                </div>
+                
+                <div class="song-info">
+                    <h1 id="title">Select a song</h1>
+                    <p id="artist">Unknown Artist</p>
+                </div>
+                
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <span id="currentTime">0:00</span>
+                    <div class="progress-bar-wrapper" id="progressWrapper">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <span id="duration">0:00</span>
+                </div>
+                
+                <!-- Controls -->
+                <div class="controls">
+                    <button class="control-btn small" id="shuffleBtn" title="Shuffle"><i class="fas fa-random"></i></button>
+                    <button class="control-btn" id="prevBtn" title="Previous"><i class="fas fa-step-backward"></i></button>
+                    <button class="control-btn play-pause-btn" id="playBtn" title="Play/Pause"><i class="fas fa-play"></i></button>
+                    <button class="control-btn" id="nextBtn" title="Next"><i class="fas fa-step-forward"></i></button>
+                    <button class="control-btn small" id="repeatBtn" title="Repeat"><i class="fas fa-redo"></i></button>
+                </div>
+                
+                <!-- Volume -->
+                <div class="volume-container">
+                    <button class="control-btn small" id="muteBtn"><i class="fas fa-volume-up"></i></button>
+                    <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1">
+                </div>
+            </div>
+        </main>
+        
+        <audio id="audio"></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
